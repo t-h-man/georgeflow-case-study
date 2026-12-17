@@ -22,3 +22,9 @@ Both reviews point to one problem: the bot keeps troubleshooting after repeated 
 ## How I’d measure it
 
 I’d track how long recurring issues take to reach Done and compare how often the same failure appears in sampled conversations before and after a fix. The walkthrough is illustrative.
+
+## Walkthrough preview
+
+Download [index.html](./index.html) and open it in a browser to explore the example.
+
+![GeorgeFlow walkthrough showing two fictional support conversations](./case-study-preview.jpg)
